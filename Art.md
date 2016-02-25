@@ -1,7 +1,7 @@
 To be filled
 
 #Concept art:
--
+![Monitor bezel](http://i.ebayimg.com/images/g/VNYAAOSwQItT0BN~/s-l1600.jpg)
 -
 -
 
