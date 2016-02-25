@@ -16,6 +16,10 @@ Sergi Parra
 
 Index here
 
-[...]
+* [[General analysis]]
+* [[Design]]
+* [[User Interface]]
+* [[Audio]]
+* [[Art]]
 
 To be improved.
