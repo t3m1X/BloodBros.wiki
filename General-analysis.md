@@ -1,1 +1,6 @@
-To be filled.
+Blood Bros is an Arcade game that was released in 1990 in Japan and Europe, while in North America it was published later by another company. It belongs to the shooter games genre, more specifically to the shooting gallery subgenre and if we specify even more, it belongs to the Cabal shooter genre. 
+This genre is based on a player controlling an in-game avatar which can run left and right, jump and aim a weapon. The name of this subgenre comes from the game Cabal, which is the first of the games that the TAD Corporation did.
+Blood Bros it's kinda a sequel of Cabal, with almost identical mechanics but oriented in a western enviroment.
+A similar game that inspired some features for Blood Bros was Shootout, a 1985 arcade game based in the gallery shooting genre published by Data East. If we talk about sales and market positioning, there's not much information about this topic but we can say that Blood Bros sold a considerable amount of copies.
+It didn't had the same succeed that his predecessor Cabal had, but it definetely had some good numbers that encouraged the  making of a SNES adaptation of Blood Bros. In the end the project was cancelled because of the death by stroke of his general game designer mr.Fusaki.
+Blood Bros was released in a upright cabinet of wood or metal that had a joystick to aim the weapon and 3 bottons for shooting/trowing grenades/roll.
