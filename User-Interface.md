@@ -28,7 +28,11 @@ Those appear before starting a stage and feature 4 pictures in diagonal showing 
 ###User Interface
 
 The User Interface features, whenever you're playing a level, the following elements from top to bottom and from left to right:
-*** Score Meters**
 
+####Score Meters
+**· Top part of the screen**
+· 1UP score meter: Can contain a number of points up to 8 digits of the points scored in a player single life. It resets when the player dies.
+· Total score meter: Works as the previous score meter, but doesn't reset when you die.
+**· Bottom part of the screen**
 
 
