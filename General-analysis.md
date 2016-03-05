@@ -17,5 +17,5 @@ It didn't had the same succeed that his predecessor Cabal had, but it definetely
 Blood Bros was released in a upright cabinet of wood or metal that had a 8-way joystick to aim the weapon and 3 bottons for shooting/trowing grenades/roll. It's oriented in a horizontal way with a 256x244 resolution and with 2048 palette color.
 Blood Bros arcade machines used the Motorola 68000 as main CPU that used 10 MHz, it also was made with the Zilog Z80 as his sound CPU and the  YM3812 that supported 3.579545 Mhz plus the OKI6295 that supported 8 Khz as sound chips.
                        
-                      ![](http://www.arcade-museum.com/images/118/118124206151.jpg)
+![](http://www.arcade-museum.com/images/118/118124206151.jpg)
 
