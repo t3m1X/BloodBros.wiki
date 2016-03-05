@@ -35,11 +35,11 @@ The User Interface features, whenever you're playing a level, the following elem
 
 **· Total score meter:** In the top central part of the screen. Works as the previous score meter, but it doesn't reset when you die.
 
-![](http://puu.sh/nvyXa/47e53f64cf.jpg)
+![](http://puu.sh/nvz5A/6f18d9b29b.jpg)
 
-**· Dynamite meter:** First element on the first line of UI of the bottom part of the screen. It features a drawing of a dynamite with the number of dynamites available on the bottom part, up to 2 digits.
+**· Dynamite meter:** First element on the first line of UI of the bottom part of the screen. It features a drawing of a dynamite with the number of dynamites available on the bottom part, up to 2 digits. The player starts the game with 10 dynamites.
 
-**· Lives meter:**  On the bottom part of the Dynamite meter, the number of lives remaining are represented by cannonballs. Can go from zero to 3 lives.
+**· Lives meter:**  On the bottom part of the Dynamite meter, the number of lives remaining are represented by cannonballs. The player starts the game with 2 lives and is given 2 more lives and sometimes an extra one when a credit is spent. Can go from zero to 3 lives.
 
 ![](http://puu.sh/nvyS4/91a3d713b4.jpg)  
 
