@@ -18,4 +18,11 @@ The high score's screen appears both after the player stops adding credits after
 
 ![](http://www.third.arcadeox.com/g/users/12/11690/coin-op_scores/bloodbro-1388953463.png)
 
-##credit input is recieved:
+##Credit input is recieved:
+###Stage screen
+
+Those appear before starting a stage and feature 4 pictures in diagonal showing each level's background, along with the number of the stage on the top left part and some western elements that change every screen.
+
+![](http://puu.sh/nvvWQ/43487fc997.jpg)
+
+###User Interface
