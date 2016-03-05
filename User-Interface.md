@@ -26,3 +26,9 @@ Those appear before starting a stage and feature 4 pictures in diagonal showing 
 ![](http://puu.sh/nvvWQ/43487fc997.jpg)
 
 ###User Interface
+
+The User Interface features, whenever you're playing a level, the following elements from top to bottom and from left to right:
+*** Score Meters**
+
+
+
