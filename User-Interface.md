@@ -27,7 +27,7 @@ Those appear before starting a stage and feature 4 pictures in diagonal showing 
 
 ###User Interface
 
-The User Interface features, whenever you're playing a level, the following elements from top to bottom and from left to right:
+The User Interface features, whenever you're playing a level, the following elements:
 
 **· 1UP score meter:** First thing on the top part of the screen for the player one, and the last thing on top for the player 2. Can contain a number of points up to 8 digits of the points scored in a player single life. It resets when the player dies.
 
@@ -39,6 +39,7 @@ The User Interface features, whenever you're playing a level, the following elem
 
 **· Foes meter:** On the central part, next to the lives meter. Works like a health or progression bar and shows the amount of enemies you have yet to shoot in order to finish the level. Nevertheless, the number of bars does not equal the number of enemies killed, but works more like a progression bar that empties when you shoot at foes. This bar will stay the same even if you're killed unless you're in a boss battle. If so, the bar will reset if the player dies and uses a new credit. When in multiplayer mode, this case only applies if both players die at the same time, which is very unlikely to happen. This characteristic makes the boss fights harder in single player.
 
+**· Credits meter:** Central on the second line of the bottom part of the screen, displays the number o credits the player has left. The credits are shared for both player 1 and 2. This means that for playing multiplayer, at least 2 credits are needed to start, and that a second player can be added at any moment of the game if that applies. This made the game friendlier for playing it multiplayer, since it means that if a friend finds the player at the store already playing and they want to play with them without having to start from the beggining, they could do so.
 
-
+**· Shooting pointer:** Controlled by the joystick, it is used to point where the player wants to shoot at. All the powerups the player is able to pick up are going to increase the area this pointer covers, doubling it or even tripling it.
 
