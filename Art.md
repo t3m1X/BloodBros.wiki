@@ -1,5 +1,7 @@
 To be filled
 
+![](https://drive.google.com/open?id=0By8FCEYFN5E8NkZZaWJSaTZoZWM)
+
 #Concept art:
 ![Monitor bezel](http://i.ebayimg.com/images/g/VNYAAOSwQItT0BN~/s-l1600.jpg)
 -
