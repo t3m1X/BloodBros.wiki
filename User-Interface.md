@@ -47,6 +47,8 @@ The User Interface features, whenever you're playing a level, the following elem
 
 **· Credits meter:** Central on the second line of the bottom part of the screen, displays the number o credits the player has left. The credits are shared for both player 1 and 2. This means that for playing multiplayer, at least 2 credits are needed to start, and that a second player can be added at any moment of the game if that applies. This made the game friendlier for playing it multiplayer, since it means that if a friend finds the player at the store already playing and they want to play with them without having to start from the beggining, they could do so.
 
-**· Shooting pointer:** Controlled by the joystick, it is used to point where the player wants to shoot at. All the powerups the player is able to pick up are going to increase the area this pointer covers, doubling it or even tripling it.
+![](http://puu.sh/nvzaK/3aa742f0cd.JPG)
+
+**· Shooting aim:** Controlled by the joystick, it is used to point where the player wants to shoot at. All the powerups the player is able to pick up are going to increase the area this pointer covers, doubling it or even tripling it.
 
 
