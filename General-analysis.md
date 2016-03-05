@@ -10,7 +10,7 @@ A similar game that inspired some features for Blood Bros was Shootout, a 1985 a
 
 ##Market positioning:
 If we talk about sales and market positioning, there's not much information about this topic but we can say that Blood Bros sold a considerable amount of copies.
-It didn't had the same succeed that his predecessor Cabal had, but it definetely had some good numbers that encouraged the  making of a SNES adaptation of Blood Bros. In the end the project was cancelled because of the death by stroke of his general game designer mr.Fusaki.
+It didn't had the same succeess its predecessor Cabal had, but it definetely had some good numbers that encouraged the  making of a SNES adaptation of Blood Bros. In the end the project was cancelled because of the death by stroke of its general game designer mr.Fusaki. After his death, there is no more activity record within the company.
 
 
 ##Technical profile:
