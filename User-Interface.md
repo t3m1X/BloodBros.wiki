@@ -14,7 +14,7 @@ The information this gives us is that the main purpose of the atract player scre
 
 ###· High Score's screen
 
-The high score's screen appears both after the player stops adding credits after dying and after he finishes the game. It lists up to 20 player scores with the background picture of the two blood brothers riding on the horse and looking to the sunset, representing what happens when you finish the game (The blood brothers coming back to town in a long but glorious journey, riding off to the sunset). This screen and the attract player screen fade one after the other after going through a screen featuring TAD's Corporation symbol, for later showing a multiplayer gameplay is no credits are inserted for a while.
+The high score's screen appears both after the player stops adding credits after dying and after he finishes the game. It lists up to 20 player scores with the background picture of the two blood brothers riding on the horse and looking to the sunset, representing what happens when you finish the game (The blood brothers coming back to town in a long but glorious journey, riding off to the sunset). This screen and the attract player screen fade one after the other after going through a screen featuring TAD's Corporation symbol, for later showing a multiplayer gameplay if no credits are inserted for a while.
 
 ![](http://www.third.arcadeox.com/g/users/12/11690/coin-op_scores/bloodbro-1388953463.png)
 
