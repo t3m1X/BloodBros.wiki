@@ -1,3 +1,4 @@
+#General analysis:
 Blood Bros is an Arcade game that was released in 1990 in Japan and Europe, while in North America it was published later by another company. It was made by the programmer Dai Kohama, the graphic artists  Jun Matsubara, Tetsu Shiraishi, Jun Fujisaku and Nao Shishino, the sound staff Yus Aoki and Yuj Tezuka and directed by Hiro Kakiuchi.
 It belongs to the shooter games genre, more specifically to the shooting gallery subgenre and if we specify even more, it belongs to the Cabal shooter genre. 
 This genre is based on a player controlling an in-game avatar which can run left and right, jump and aim a weapon. The name of this subgenre comes from the game Cabal, which is the first of the games that the TAD Corporation did.
