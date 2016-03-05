@@ -1,5 +1,5 @@
 #User Interface
-##When no credit input is recieved:
+##No credit input is recieved:
 ###· Attract player's screen 
 
 The attract player screen is the presentation card of the game to the public, thus meaning that it had to give you an intial idea of what the game was about.  
@@ -18,4 +18,4 @@ The high score's screen appears both after the player stops adding credits after
 
 ![](http://www.third.arcadeox.com/g/users/12/11690/coin-op_scores/bloodbro-1388953463.png)
 
-##Ingame UI, when there's credit input:
+##credit input is recieved:
