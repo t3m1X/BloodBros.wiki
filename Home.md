@@ -15,7 +15,7 @@ Blood Bros. (ブラッドブラザーズ) is a 1990 arcade game developed and pu
 ![](http://puu.sh/nvzop/6833548762.png)
 ### Team's Github accounts:
 
-· Iván Papiol [IVREI0T](https://github.com/IVREI0T)
+· [Iván Papiol](https://github.com/IVREI0T)
  
 · Marcos Vera 
 
