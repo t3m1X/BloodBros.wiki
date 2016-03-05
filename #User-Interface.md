@@ -1,4 +1,3 @@
-#User Interface
 ##Attract player's screen 
 
 The attract player screen is the presentation card of the game to the public, thus meaning that it had to give you an intial idea of what the game was about.  
