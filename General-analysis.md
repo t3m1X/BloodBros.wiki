@@ -1,18 +1,19 @@
 #General analysis:
+
+##Genre & History of the game:
 Blood Bros is an Arcade game that was released in 1990 in Japan and Europe, while in North America it was published later by another company. It was made by the programmer Dai Kohama, the graphic artists  Jun Matsubara, Tetsu Shiraishi, Jun Fujisaku and Nao Shishino, the sound staff Yus Aoki and Yuj Tezuka and directed by Hiro Kakiuchi.
 It belongs to the shooter games genre, more specifically to the shooting gallery subgenre and if we specify even more, it belongs to the Cabal shooter genre. 
 This genre is based on a player controlling an in-game avatar which can run left and right, jump and aim a weapon. The name of this subgenre comes from the game Cabal, which is the first of the games that the TAD Corporation did.
 Blood Bros it's kinda a sequel of Cabal, with almost identical mechanics but oriented in a western enviroment.
-A similar game that inspired some features for Blood Bros was Shootout, a 1985 arcade game based in the gallery shooting genre published by Data East. If we talk about sales and market positioning, there's not much information about this topic but we can say that Blood Bros sold a considerable amount of copies.
+A similar game that inspired some features for Blood Bros was Shootout, a 1985 arcade game based in the gallery shooting genre published by Data East. 
+
+##Market positioning:
+If we talk about sales and market positioning, there's not much information about this topic but we can say that Blood Bros sold a considerable amount of copies.
 It didn't had the same succeed that his predecessor Cabal had, but it definetely had some good numbers that encouraged the  making of a SNES adaptation of Blood Bros. In the end the project was cancelled because of the death by stroke of his general game designer mr.Fusaki.
+
+
+##Technical profile:
 Blood Bros was released in a upright cabinet of wood or metal that had a 8-way joystick to aim the weapon and 3 bottons for shooting/trowing grenades/roll. It's oriented in a horizontal way with a 256x244 resolution and with 2048 palette color.
+Blood Bros arcade machines used the Motorola 68000 as main CPU that used 10 MHz, it also was made with the Zilog Z80 as his sound CPU and the  YM3812 that supported 3.579545 Mhz plus the OKI6295 that supported 8 Khz as sound chips.
 
-TECHNICAL INFORMATION:
-Main CPU : Motorola 68000 (@ 10 Mhz)
-Sound CPU : Zilog Z80 (@ 3.579545 Mhz)
-Sound Chips : YM3812 (@ 3.579545 Mhz), OKI6295 (@ 8 Khz)
 
-http://www.arcade-history.com/?n=blood-bros.&page=detail&id=291
-https://en.wikipedia.org/wiki/Blood_Bros.#References
-http://www.arcade-museum.com/game_detail.php?game_id=7163
-http://xtremeretro.com/blood-bros/
