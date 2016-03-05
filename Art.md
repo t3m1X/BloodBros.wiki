@@ -7,7 +7,7 @@ To be filled
 
 -some kinds of images like gameplay's moments-
 
-#Sprites
+##Sprites
 Main characters:
 -Images of characters and some description-
 
@@ -41,7 +41,7 @@ Destroyable:
 -Buildings
 -Images of each building and some description-
 
-#Level Art
+##Level Art
 -Blood bros have () stages with four leves each stage.  Somes of this level have the characteristic western theme of the game, but not always will be a saloon or a typical plain with a rolling plant. There are level like waterfalls, mines and enemies forts. 
 
 -Somes levels example-
