@@ -3,19 +3,7 @@
 Welcome to the Blood Bros. wiki!
 Blood Bros. (ブラッドブラザーズ) is a 1990 arcade game developed and published by TAD Corporation in Japan and Europe. It is a spiritual sequel to Cabal, with almost identical mechanics.
 
-
-### Team Undead Renegades
-
-Iván Papiol
- 
-Marcos Vera 
-
-Oscar Larios
- 
-Sergi Parra
-
-
-Index here
+## Wiki's Index
 
 * [[General analysis]]
 * [[Design]]
@@ -23,4 +11,17 @@ Index here
 * [[Audio]]
 * [[Art]]
 
+
+![](http://puu.sh/nvzop/6833548762.png)
+### Team's Github accounts:
+
+· Iván Papiol
+ 
+· Marcos Vera 
+
+· Oscar Larios
+ 
+· Sergi Parra
+
+////////
 To be improved.
