@@ -22,6 +22,7 @@ The game can be played solo or multiplayer, with few or no differences in gamepl
 
 The game has two main characters, the cowboy and the indian.
 Both can be seen when are playing in cooperative mode, but they only change in aspect; the mechanics and moves are exactly the same for each despite having different weapons. The cowboy holds two revolvers, while the indian has a rifle. 
+
 The player 1's aim (the cowboy) moves a blue squared aim, while the player (the indian) moves an orange one with more rounded edges.
 
 ###Powerups:
@@ -49,33 +50,28 @@ Both are quick, so you must be fast shooting at them if you wanna get his poweru
 * **Tiny indian**: Appears at the beggining of some levels and if you shoot at him while he walks, he will give you
 shotgun ammunation
 
-The iron can: Quite common through all the levels, this item will grant you +1000 powerups that will be add to your score.This will happen 
-anytime you shoot at the can while it's in the mid air.
+* **Iron can**: Appears in all the levels, this item will grant you +100 powerups anytime you shoot at the can while it's in mid air. If shoot repeatidly without hitting the floor, grants special bonuses.
 
-The romantic couple: This two lovers will appear sometimes and will give you dynamite and score bonuses if you shoot at them.
+* **Romantic couple**: This two lovers will appear sometimes and will give you dynamite and score bonuses if you shoot at them.
 
-The river piranha: This npc will give you shotgun ammunation when you hit him. It only appears in levels with water.
+* **River piranha**: This npc will give you shotgun ammunation when you hit him. It only appears in levels with water.
 
-The bank robber: This npc will grant you dynamite for every shoot you hit.
-
+* **Bank robber**: This npc will grant you dynamite for every shoot you hit.
 
 
 ###Enemy NPC's:
 
-Green Cowboy/Indian: This green shirt enemy it's the most common one in all the game. He will run, roll , shoot and even try to fool
-you while he poses but don't shoots. You may also see him riding a horse or a wagon with more of his friends. He shoots you
-a round and slow proyectile easy to avoid.
+-Note that all the bullets that enemies shoot you can be destroyed. Also, rolling avoids bullets from reaching you.
 
-Military wagon: This enemy will come in groups of 4 in the most of the cases. It's big and slow, plus it takes him some
-time to shoot at you, so it's easy to kill.
+* **Green Cowboy/Indian**: This green shirt enemy it's the most common one in all the game. He will run, roll , shoot and even try to fool you while he poses but doesn't shoot. You may also see him riding a horse or a wagon with more of his friends. He shoots a round and slow proyectile easy to avoid.
 
-Blue Cowboy/Indian: This npc will show himself from a far, and will trow some explosive proyectile that are an easy mid air target,
-so you can easily break them.
+* **Military wagon**: This enemy will come in groups of 4 in the most of the cases. It's big and slow, plus it takes it some time to shoot at you, so it's easy to kill.
 
-Plane: This enemy is fast , but his weakness it's the triple explosive proyectile that he trows, it's easy to avoid/destroy.
+* **Blue Cowboy/Indian**: This npc will show himself from afar, and will trow some explosive proyectile that are an easy mid air target.
 
-Zeppellin: This big enemy will appear sometimes and shoot a flurry of bullets at you. The good thing about it it's that
-if you roll to anyside the bullets wont' reach you.
+* **Plane**: This enemy is fast , but its weakness it's the triple explosive proyectile that he trows.
+
+* **Zeppellin**: This big enemy will appear sometimes and shoot a flurry of bullets at you. The good thing about it it's that if you roll to anyside the bullets wont' reach you.
 
 The bald prisoner: This enemy it's quite unusual. He will walk slow and trow an explosive to you. 
 
