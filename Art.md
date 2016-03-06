@@ -61,7 +61,9 @@ Items:
 
 
 -Score's items:
--Images of each score's items and their values-
+
+![](http://puu.sh/nxh8L/383e2d2a56.jpg)
+
 
 Destroyable:
 -Objects:
