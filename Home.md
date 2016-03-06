@@ -27,5 +27,3 @@ Blood Bros. (ブラッドブラザーズ) is a 1990 arcade game developed and pu
 * [Oscar Larios](https://github.com/Megaoski)
  
 * [Sergi Parra](https://github.com/sergiparrar)
-
-![](http://arcademarquee.com/wp-content/uploads/2015/02/blood-brothers_marquee.jpg)
