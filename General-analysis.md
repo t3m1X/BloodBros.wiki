@@ -7,8 +7,9 @@ This genre is based on a player controlling an in-game avatar which can run left
 Blood Bros is a sequel of Cabal, with almost identical mechanics but oriented in a western enviroment.
 A similar game that inspired some features for Blood Bros was Shootout, a 1985 arcade game based in the gallery shooting genre published by Data East. 
 
-![](http://40.media.tumblr.com/046207783393ea7a6545c129b9b309f7/tumblr_nj7g6hcYdE1tzwbf7o1_1280.png)                                                     ![](http://www.hardcoregaming101.net/cabal/cabalflyerj.jpg)
-
+![](http://40.media.tumblr.com/046207783393ea7a6545c129b9b309f7/tumblr_nj7g6hcYdE1tzwbf7o1_1280.png)  
+^ Japanese Blood Bros promotional flier, featuring concept art of the game along with 4 screenshots.
+                                                   
 ##Market positioning:
 
 there's not much information about the topic but it is certain that Blood Bros sold a considerable amount of copies.
