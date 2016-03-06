@@ -73,48 +73,38 @@ shotgun ammunation
 
 * **Zeppellin**: This big enemy will appear sometimes and shoot a flurry of bullets at you. The good thing about it it's that if you roll to anyside the bullets wont' reach you.
 
-The bald prisoner: This enemy it's quite unusual. He will walk slow and trow an explosive to you. 
+* **The bald prisoner**: This enemy is quite unusual. He will walk slow and trow an explosive to you. 
 
-Canoe indians: This npc will only appear in levels with water. It consists on two indians in the same boat that have a fast shot.
+* **Canoe indians**: This npc will only appear in levels with water. It consists on two indians in the same boat that have a fast shot.
 
-Riding indian: This enemy it's not common and it's quite annoying because of his shot. He shots a fire arrow that will
-expand if it reaches land.
+* **Riding indian**: Uncommon. He shots an array of fire arrows that will expand if they reach land, and stay there for a while.
 
-Strong indian: An unusual enemy that it's quite big but fast at the same time, plus his shot is special and it can be hard to avoid.
-Definetly a strong enemy.
+* **Strong indian**: An unusual enemy that it's quite big but fast at the same time, plus his shot is special and can be hard to avoid. Definetly a strong enemy.
 
-Barrel guy: This npc it's really annoying because of his mechanic to avoid your shooting. He will hide himself in a barrel
-and will be inmune to your fire.
+* **Barrel guy**:  When hidden in the barrel, this enemy is inmune to your fire.
 
-Gendarmes: This enemy will appear rarely. He's quite big but it's easy to fire at him. He walks fast so be careful.
+* **Gendarmes**: This enemy will appear rarely. He's quite big but it's easy to fire at him. He walks fast.
 
-The gabardine man: Strange npc that will walk quite fast until it fires at you. Then he will walk really slow.
+* **The gabardine man**: Strange npc that will walk quite fast until it fires at you. Then he will walk really slow.
 
-Feather indian: Not so common, this enemy will walk quite slow but with a lot of hp.
+* **Feather indian**: Not so common, this enemy will walk quite slow but with a lot of hp.
 
-Boomerang guy: Really rare npc that will trow you boomerangs that are quite unpredictable.
-
-
-
-
+* **Boomerang guy**: Really rare npc that will trow you boomerangs that are quite unpredictable.
 
 
 ###Bosses:
 
-Train Boss: It's the first boss in the game so his difficulty it's quite low. The train will appear from afar an will come faster until it reaches your 
-position. The only way to del damage to it it's shooting at the first wagon the wheels and to his guns. 
+* 1st stage; **Train Boss**: It's the first boss in the game so its difficulty is quite low. The train will appear from afar an will come faster until it reaches your position. The only way to deal damage to it it's shooting at the first wagon, the wheels and its guns. 
 
-Big Zeppellin: The second boss of the game it's almost as easy as the first one. You will just have to avoid his fire and shoot at him. It's really big
+* 2nd stage; **Big Zeppellin**: The second boss of the game it's almost as easy as the first one. You will just have to avoid his fire and shoot at him. It's really big
 so aiming at him it's not a problem, but it has a big amount of hp.
 
-Fire Birds: Probably one of the strongest bosses in the game. This 3 birds have a lot of mechanics and his fire will expand on the ground.
+* 3rd stage; **Fire Birds**: Probably one of the strongest bosses in the game. This 3 birds have a lot of mechanics and his fire will expand on the ground.
 When it only remains one, it will change his fire and his proyectile mechanic. Now the fire that touches the ground will become little
 birds that will fire at you. They are quite annoying if you don't kill them fast.
 
-Snake: Tought boss, this enemy will only receive damage the most of the times if you fire at his head. This is quite hard because he's really fast and
-his moves are not predicted easy. It trows fire and fire sparks that will burn in the ground.
+* 4th stage; **Giant Snake**: Tough boss, this enemy will only receive damage the most of the times if you fire at his head. This is quite hard because he's really fast and its moves are not predicted easyly. It trows fire and fire sparks that will burn in the ground.
   
-Big Bad John: The final boss battle will begin with you fighting a mdern train that fires trought a lot of guns. These guns are his weak points because
-it can only be damaged by shooting at them. When you detroy the train Big Bad John will appear. He's quite big, so shooting at him won't be a problem.
-His proyectiles are fast and he can trow you explosive barrels, plus sometimes it will use his machine gun that has an special fire effect.
+* 5th stage; **Big Bad John**: The final boss battle will begin with you fighting a mdern train that fires trought a lot of guns. These guns are his weak points because it can only be damaged by shooting at them. When you detroy the train, Big Bad John will appear. He's quite big, so he's easy to aim.
+His projectiles are fast and he can trow you explosive barrels, plus sometimes he will use his machine gun that has an special fire effect.
  
