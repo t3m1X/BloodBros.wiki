@@ -4,7 +4,7 @@
 
 Blood Bros. (ブラッドブラザーズ) is a 1990 arcade game developed and published by TAD Corporation in Japan and Europe. It is a spiritual sequel to Cabal, with almost identical mechanics.
 
-In this wiki, we, the team Undead Renegades, are going to analyze the game but by bit before ripping it off.
+In this wiki, we, the team Undead Renegades, are going to analyze the game bit by bit before ripping it off.
 
 ## Wiki's Index
 
