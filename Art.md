@@ -53,6 +53,11 @@ projectiles:
 Items:
 -Weapons:
 -Images of each weapon, watchpoint and some description-
+
+-live up: 
+http://puu.sh/nxgMi/d07da3d04b.jpg
+
+
 -Score's items:
 -Images of each score's items and their values-
 
