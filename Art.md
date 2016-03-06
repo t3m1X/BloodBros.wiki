@@ -13,12 +13,18 @@ Main characters:
 
 Suppoters NPCs:
 -Piggy brothers
+
 ![](http://puu.sh/nwQiS/33b88c1e0e.jpg)
--Images of characters and some description-
+
+
 -Native boss 
--Images of characters and some description-
+
+
+
 -Skirt  ladys
--![](https://drive.google.com/file/d/0B-crYRyZAK8aUmdTaDBaYzlzeTA/view?usp=sharing)
+
+
+
 
 Enemies characters:
 -Basic enemies (cowboy and american natives)
