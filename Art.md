@@ -10,8 +10,7 @@ To be filled
 ##Sprites
 Main characters:
 
-
-http://puu.sh/nwQys/677d0da94f.jpg
+![](http://puu.sh/nwQys/677d0da94f.jpg)
 
 Suppoters NPCs:
 -Piggy brothers
