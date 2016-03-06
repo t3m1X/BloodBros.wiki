@@ -17,62 +17,29 @@ Blood bros is a western styled shoot'em'up that focuses it's mood on being a wes
 * **Lack of story:** The lack of explanation also adds up for the player not to think about stuff and only focus on shooting. The transitions between each level are funny but brief, so that the user doesn't have time to take their focus off the screen.
 
 
-
 ##Sprites
-Main characters:
 
-![](http://puu.sh/nwQys/677d0da94f.jpg)
+We don’t yet have all the spritesheets needed for the making of the game due to a lack of content on the net. For this reason, we have developed a fast method of extracting clean sprites directly from the emulator, described ahead:
 
-Suppoters NPCs:
--Piggy brothers
+* For accessing the sprites ingame, [we have used this tutorial for ripping-off images from a MAME ROM](http://soronline.net/mamerips.htm)
 
-![](http://puu.sh/nwQiS/33b88c1e0e.jpg)
+* After we have been able to access the sprites, we have created a grid in order to separate each tile from each other in Photoshop in order to be able to mix them later easily. 
 
+The Grid was created using the way tiles are organized in mame as reference. This means that from this format;
 
--Native boss 
+![](http://puu.sh/nxiyB/1609e4f1c6.png)
 
-![](http://puu.sh/nwRwi/4b93930ca0.png)
+We can extract the following grid;
 
+![Grid](http://puu.sh/nxigf/8bdf0331fc.png)
 
--Skirt  ladys
+* After the elements are separated, putting the tiles back together is easy as making a puzzle with few square pieces. 
 
-![](http://puu.sh/nwRs6/fc70650ae7.jpg)
+Here's a vision of how the final spritesheets are going to look like. The time spent for the whole spritesheet isn't bigger than thirty minutes after getting comfortable with the method.
 
-
-
-Enemies characters:
--Basic enemies (cowboy and american natives)
--Images of charactersn (In this case all variations and their deaths poses)  and some description-
--Special enemies:
--Images of each enemies and some description-
--Enemie Bosses:
--Images of each boss and variations plus some description-
-
-projectiles:
-
-Items:
--Weapons:
--Images of each weapon, watchpoint and some description-
-
--live up: 
+![](http://puu.sh/nxiO9/2a0b6bda1a.jpg)
 
 
-![](http://puu.sh/nxgMi/d07da3d04b.jpg)
-
-
--Score's items:
-
-![](http://puu.sh/nxh8L/383e2d2a56.jpg)
-
-
-Destroyable:
--Objects:
--Images of each objects and some description-
--Buildings
--Images of each building and some description-
-
-##Level Art
--Blood bros have () stages with four leves each stage.  Somes of this level have the characteristic western theme of the game, but not always will be a saloon or a typical plain with a rolling plant. There are level like waterfalls, mines and enemies forts. 
 
 -Somes levels example-
 
