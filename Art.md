@@ -13,6 +13,7 @@ Main characters:
 
 Suppoters NPCs:
 -Piggy brothers
+![](http://puu.sh/nwQiS/33b88c1e0e.jpg)
 -Images of characters and some description-
 -Native boss 
 -Images of characters and some description-
