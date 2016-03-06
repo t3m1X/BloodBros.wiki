@@ -20,6 +20,7 @@ Suppoters NPCs:
 
 -Native boss 
 
+![](http://puu.sh/nwRwi/4b93930ca0.png)
 
 
 -Skirt  ladys
