@@ -5,7 +5,7 @@ When the two blood brothers defeat Big John, they retrieve the treasure he had s
 
 ![](http://puu.sh/nx9O8/50c22b75f7.jpg)
 
-The game though shows how multiplayer centered is if you finish the game with only one player. If you do, the text and the imagess will be exactly the same, but with one of the brothers missing.
+The game shows that how multiplayer centered is when you finish the game with only one player. If you do, the text and the images will be exactly the same, but with one of the brothers mysteriously missing. Although it's hilariously covered not to seem so, the solo ending may feel a bit odd.
 
 ![](http://puu.sh/nxa6S/2456b1c484.jpg)
 
