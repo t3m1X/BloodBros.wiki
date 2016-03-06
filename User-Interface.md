@@ -52,3 +52,9 @@ The User Interface features, whenever you're playing a level, the following elem
 **· Shooting aim:** Controlled by the joystick, it is used to point where the player wants to shoot at. All the powerups the player is able to pick up are going to increase the area this pointer covers, doubling it or even tripling it.
 
 
+##Game Controls
+
+* **Shooting**: The player fires one bullet when tapped. When hold still, it fires retpeatidly.
+* **Roll**: The player rolls and is immune to damage while rolling.
+* **Dynamite**: The player throws one dynamite that explodes in a ratius. 
+* **Movement**: It's controlled with the same joystick the player aims, and it's blocked while the player is shooting.
