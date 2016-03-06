@@ -1,8 +1,10 @@
 #General analysis:
 
 ##Genre & History of the game:
+
 Blood Bros is an Arcade game that was released in 1990 in Japan and Europe, while in North America it was published later by another company. It was made by the programmer Dai Kohama, the graphic artists  Jun Matsubara, Tetsu Shiraishi, Jun Fujisaku and Nao Shishino, the sound staff Yus Aoki and Yuj Tezuka and directed by Hiro Kakiuchi.
 It belongs to the shooter games genre, more specifically to the shooting gallery subgenre and if we specify even more, it belongs to the Cabal shooter genre. 
+
 This genre is based on a player controlling an in-game avatar which can run left and right, jump and aim a weapon. The name of this subgenre comes from the game Cabal, which is the first of the games that the TAD Corporation did.
 Blood Bros is a sequel of Cabal, with almost identical mechanics but oriented in a western enviroment.
 A similar game that inspired some features for Blood Bros was Shootout, a 1985 arcade game based in the gallery shooting genre published by Data East. 
@@ -12,8 +14,8 @@ A similar game that inspired some features for Blood Bros was Shootout, a 1985 a
                                                    
 ##Market positioning:
 
-there's not much information about the topic but it is certain that Blood Bros sold a considerable amount of copies.
-It didn't had the same succeess its predecessor Cabal had, but it definetely had some good numbers that encouraged the  making of a SNES adaptation of Blood Bros. In the end the project was cancelled because of the death by stroke of its general game designer, mr.Fusaki. After his death, there is no more activity record within the company.
+There's not much information about the topic but it is certain that Blood Bros sold a considerable amount of copies.
+It didn't had the same succeess its predecessor Cabal had, but it definetely had some good numbers that encouraged the  making of a SNES adaptation of Blood Bros. In the end this SNES project was cancelled because of the death by stroke of its general game designer, mr.Fusaki. After his death, there is no more activity record within the company.
 
 
 ##Technical profile:
