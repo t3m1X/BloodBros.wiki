@@ -40,9 +40,6 @@ Here's a vision of how the final spritesheets are going to look like. The time s
 ![](http://puu.sh/nxiO9/2a0b6bda1a.jpg)
 
 
-
--Somes levels example-
-
 #Promotional art & sheets gallery
 
 ![Promotional ad for arcade shop owners](http://img1.game-oldies.com/sites/default/files/packshots/coin-op-arcade/bloodbro.png)![1991 TECMO BLOOD BROS. JP ARTWORKS](http://i.ebayimg.com/images/g/jMsAAOSwQPlV-Pkm/s-l1600.jpg)
