@@ -19,34 +19,34 @@ The game can be played solo or multiplayer, with few or no differences in gamepl
 
 
 ###Main characters:
-The game has two main characters, the cowboy and the indian. You can see them both if you are playing in cooperative mode,
-but they only change in aspect, the mechanics and moves are the same for each. The cowboy holds two revolvers, while the 
-indian brother has a rifle.
+
+The game has two main characters, the cowboy and the indian.
+Both can be seen when are playing in cooperative mode, but they only change in aspect; the mechanics and moves are exactly the same for each despite having different weapons. The cowboy holds two revolvers, while the indian has a rifle. 
+The player 1's aim (the cowboy) moves a blue squared aim, while the player (the indian) moves an orange one with more rounded edges.
 
 ###Powerups:
 
-Dynamite: It will allow you to get some explosive ammunation to shoot at your enemies.
+* **Dynamite**: It will allow you to get some explosive ammunation to shoot at your enemies.
 
-Shoutgun ammunation: This power up helps you at making more damage to the enemy by empowering your shooting suring a period of time
+* **Shoutgun ammunition**: This power up helps you at making more damage to the enemy by empowering your shooting suring a period of time
 
-1up: This powerup is super strange and will only be obtained by shooting a lot of times to the iron can before it lands
-to the ground. It will add 1 life to your game.
+* **1up**: This powerup is super strange to obtain naturally and will only be obtained by shooting a lot of times to the iron can before it lands to the ground. Otherwise, you can get one after you insert a new coin, but only sometimes. It will add 1 life to the player's life that picks it.
 
-Score bonuses: These power ups are all over the game and will add some punctuation to your game score. You will find them
-in different formats.
+* **Score bonuses**: These power ups are all over the game and will add points to your game score. They're found in different formats, and are obtained after shooting the score bonuses vessels, which are usually the support sprites that are not enemies nor bosses.
 
 ###NPC's: 
-Here we will see supportive characters, the enemy ones and the bosses.
 
-###Supportive NPC's:
+Here we will see support characters, the enemies and bosses.
 
-Pigs: During every level in all stages you will find some piggies that will grant you some powerups. The grey one 
+###Support NPC's:
+
+* **Pigs:** During every level in all stages you will find some piggies that will grant you some powerups. The grey one 
 will give you shotguns that will improve your shots during an amount of time; the orange one will give you dynamite.
 Both are quick, so you must be fast shooting at them if you wanna get his powerups
 
-The skirt lady: This npc/powerup it's not as usual as other ones, and it will grant you dynamite every time you shoot at her.
+* **Skirt lady**: This npc/powerup it's not as usual as other ones, and it will grant you dynamite every time you shoot at her. Appears first at the first level and is a distinctive element of the game.
 
-The little indian: Appears at the beggining of some levels and if you shoot at him while he walks, he will give you
+* **Tiny indian**: Appears at the beggining of some levels and if you shoot at him while he walks, he will give you
 shotgun ammunation
 
 The iron can: Quite common through all the levels, this item will grant you +1000 powerups that will be add to your score.This will happen 
