@@ -15,3 +15,110 @@ The game shows that how multiplayer centered is when you finish the game with on
 The game consts of 5 stages with 4 levels and a final boss each, thus making the game have 20 levels and 5 bosses in total. Even though enemies and powerups repeat within levels, every level gets its distinction from each other by having different backgrounds and by having a different order in which events and enemies appear.
 
 The game can be played solo or multiplayer, with few or no differences in gameplay between the two.
+
+
+
+###Main characters:
+The game has two main characters, the cowboy and the indian. You can see them both if you are playing in cooperative mode,
+but they only change in aspect, the mechanics and moves are the same for each. The cowboy holds two revolvers, while the 
+indian brother has a rifle.
+
+###Powerups:
+
+Dynamite: It will allow you to get some explosive ammunation to shoot at your enemies.
+
+Shoutgun ammunation: This power up helps you at making more damage to the enemy by empowering your shooting suring a period of time
+
+1up: This powerup is super strange and will only be obtained by shooting a lot of times to the iron can before it lands
+to the ground. It will add 1 life to your game.
+
+Score bonuses: These power ups are all over the game and will add some punctuation to your game score. You will find them
+in different formats.
+
+###NPC's: 
+Here we will see supportive characters, the enemy ones and the bosses.
+
+###Supportive NPC's:
+
+Pigs: During every level in all stages you will find some piggies that will grant you some powerups. The grey one 
+will give you shotguns that will improve your shots during an amount of time; the orange one will give you dynamite.
+Both are quick, so you must be fast shooting at them if you wanna get his powerups
+
+The skirt lady: This npc/powerup it's not as usual as other ones, and it will grant you dynamite every time you shoot at her.
+
+The little indian: Appears at the beggining of some levels and if you shoot at him while he walks, he will give you
+shotgun ammunation
+
+The iron can: Quite common through all the levels, this item will grant you +1000 powerups that will be add to your score.This will happen 
+anytime you shoot at the can while it's in the mid air.
+
+The romantic couple: This two lovers will appear sometimes and will give you dynamite and score bonuses if you shoot at them.
+
+The river piranha: This npc will give you shotgun ammunation when you hit him. It only appears in levels with water.
+
+The bank robber: This npc will grant you dynamite for every shoot you hit.
+
+
+
+###Enemy NPC's:
+
+Green Cowboy/Indian: This green shirt enemy it's the most common one in all the game. He will run, roll , shoot and even try to fool
+you while he poses but don't shoots. You may also see him riding a horse or a wagon with more of his friends. He shoots you
+a round and slow proyectile easy to avoid.
+
+Military wagon: This enemy will come in groups of 4 in the most of the cases. It's big and slow, plus it takes him some
+time to shoot at you, so it's easy to kill.
+
+Blue Cowboy/Indian: This npc will show himself from a far, and will trow some explosive proyectile that are an easy mid air target,
+so you can easily break them.
+
+Plane: This enemy is fast , but his weakness it's the triple explosive proyectile that he trows, it's easy to avoid/destroy.
+
+Zeppellin: This big enemy will appear sometimes and shoot a flurry of bullets at you. The good thing about it it's that
+if you roll to anyside the bullets wont' reach you.
+
+The bald prisoner: This enemy it's quite unusual. He will walk slow and trow an explosive to you. 
+
+Canoe indians: This npc will only appear in levels with water. It consists on two indians in the same boat that have a fast shot.
+
+Riding indian: This enemy it's not common and it's quite annoying because of his shot. He shots a fire arrow that will
+expand if it reaches land.
+
+Strong indian: An unusual enemy that it's quite big but fast at the same time, plus his shot is special and it can be hard to avoid.
+Definetly a strong enemy.
+
+Barrel guy: This npc it's really annoying because of his mechanic to avoid your shooting. He will hide himself in a barrel
+and will be inmune to your fire.
+
+Gendarmes: This enemy will appear rarely. He's quite big but it's easy to fire at him. He walks fast so be careful.
+
+The gabardine man: Strange npc that will walk quite fast until it fires at you. Then he will walk really slow.
+
+Feather indian: Not so common, this enemy will walk quite slow but with a lot of hp.
+
+Boomerang guy: Really rare npc that will trow you boomerangs that are quite unpredictable.
+
+
+
+
+
+
+###Bosses:
+
+Train Boss: It's the first boss in the game so his difficulty it's quite low. The train will appear from afar an will come faster until it reaches your 
+position. The only way to del damage to it it's shooting at the first wagon the wheels and to his guns. 
+
+Big Zeppellin: The second boss of the game it's almost as easy as the first one. You will just have to avoid his fire and shoot at him. It's really big
+so aiming at him it's not a problem, but it has a big amount of hp.
+
+Fire Birds: Probably one of the strongest bosses in the game. This 3 birds have a lot of mechanics and his fire will expand on the ground.
+When it only remains one, it will change his fire and his proyectile mechanic. Now the fire that touches the ground will become little
+birds that will fire at you. They are quite annoying if you don't kill them fast.
+
+Snake: Tought boss, this enemy will only receive damage the most of the times if you fire at his head. This is quite hard because he's really fast and
+his moves are not predicted easy. It trows fire and fire sparks that will burn in the ground.
+  
+Big Bad John: The final boss battle will begin with you fighting a mdern train that fires trought a lot of guns. These guns are his weak points because
+it can only be damaged by shooting at them. When you detroy the train Big Bad John will appear. He's quite big, so shooting at him won't be a problem.
+His proyectiles are fast and he can trow you explosive barrels, plus sometimes it will use his machine gun that has an special fire effect.
+ 
