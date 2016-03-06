@@ -23,7 +23,7 @@ We don’t yet have all the spritesheets needed for the making of the game due t
 
 * For accessing the sprites ingame, [we have used this tutorial for ripping-off images from a MAME ROM](http://soronline.net/mamerips.htm)
 
-* After we have been able to access the sprites, we have created a grid in order to separate each tile from each other in Photoshop in order to be able to mix them later easily. 
+* Once we have been able to access the sprites, we have created a grid in order to separate each tile from each other in Photoshop in order to be able to mix them later easily. 
 
 The Grid was created using the way tiles are organized in mame as reference. This means that from this format;
 
